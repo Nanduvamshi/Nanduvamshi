@@ -25,7 +25,6 @@ I'm **Nandhu** — an **AI Engineer** with **1 year of experience** building pro
 - 🤖 **Obsessed with** LLMs, RAG pipelines, agentic workflows, and making AI do the heavy lifting
 - 🛠️ **No-code visionary** — built a Figma-to-code AI platform that converts designs into production React/Next.js apps automatically
 - 🎙️ **Multilingual AI** — built a voice-enabled chatbot supporting 6 languages (Kannada, Punjabi, Hindi, English, Telugu, Tamil) using NeMo ASR
-- 🎓 **B.Tech in CS** from Gurukul Kangri Vishwavidyalaya with a 8.5 CGPA
 - ⚡ **Fun fact:** I use AI to build AI tools — meta, right?
 
 ---
