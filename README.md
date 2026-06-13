@@ -19,9 +19,8 @@
 
 ## 🧠 About Me
 
-I'm **Nandhu** — an **AI Engineer** with **1 year of experience** building production-grade AI systems, full-stack platforms, and intelligent agents that actually ship. I turn complex ideas into robust, scalable software.
+I'm **Nandhu** — an **AI Enthusiast** building production-grade AI systems, full-stack platforms, and intelligent agents that actually ship. I turn complex ideas into robust, scalable software.
 
-- 🚀 **Currently building** Solis Insurify — a 100k+ LOC enterprise SaaS platform with 13 NestJS microservices, AI-assisted via Claude Code
 - 🤖 **Obsessed with** LLMs, RAG pipelines, agentic workflows, and making AI do the heavy lifting
 - 🛠️ **No-code visionary** — built a Figma-to-code AI platform that converts designs into production React/Next.js apps automatically
 - 🎙️ **Multilingual AI** — built a voice-enabled chatbot supporting 6 languages (Kannada, Punjabi, Hindi, English, Telugu, Tamil) using NeMo ASR
@@ -97,13 +96,6 @@ I'm **Nandhu** — an **AI Engineer** with **1 year of experience** building pro
 
 ---
 
-## 🏆 Experience & Education
-
-**💼 Data Scientist @ Solis Technology Pvt Ltd** *(June 2025 – Present | Gurugram, Delhi)*
-> Building enterprise-grade AI-powered SaaS platform at scale
-
-**🎓 B.Tech in Computer Science** — Gurukul Kangri Vishwavidyalaya *(2021–2025)*
-> CGPA: 8.5/10
 
 **📜 Certifications**
 > Cognizant Artificial Intelligence Job Simulation (2024)
